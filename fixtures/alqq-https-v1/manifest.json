@@ -1,0 +1,69 @@
+{
+  "classification": "SYNTHETIC_TEST_ASSETS_ONLY",
+  "fixture": "alqq-https-v1",
+  "assets": [
+    {
+      "file": "zhihu-cover.png",
+      "platform": "zhihu",
+      "order": null,
+      "width": 1920,
+      "height": 1080,
+      "size": 10474,
+      "sha256": "9c70a1d72c9e7c46a73a592c7336a53c37f8012428e045fc2d18b8acc497ba3d"
+    },
+    {
+      "file": "xhs-01.png",
+      "platform": "xiaohongshu",
+      "order": 1,
+      "width": 1080,
+      "height": 1440,
+      "size": 8266,
+      "sha256": "daf41ffdb78b33c37b842e36451a0f8c747bc3d982eeb8151b3f2b2196f196bc"
+    },
+    {
+      "file": "xhs-02.png",
+      "platform": "xiaohongshu",
+      "order": 2,
+      "width": 1080,
+      "height": 1440,
+      "size": 8366,
+      "sha256": "0346090e31ebec692663e578c5005eeff589fab6e57e06e0d61b482fc337e056"
+    },
+    {
+      "file": "xhs-03.png",
+      "platform": "xiaohongshu",
+      "order": 3,
+      "width": 1080,
+      "height": 1440,
+      "size": 8368,
+      "sha256": "67752c4d8aae432826721d9496799f1e8768c56699957d5e33166095fe0082b2"
+    },
+    {
+      "file": "xhs-04.png",
+      "platform": "xiaohongshu",
+      "order": 4,
+      "width": 1080,
+      "height": 1440,
+      "size": 9003,
+      "sha256": "c2a6fdf9a8fd9a2f9ef272ee0f69d32094fcb57addb9ac11a17677aa2a7f4c27"
+    },
+    {
+      "file": "xhs-05.png",
+      "platform": "xiaohongshu",
+      "order": 5,
+      "width": 1080,
+      "height": 1440,
+      "size": 8368,
+      "sha256": "32d3b43ecbc0dce95fa409a05348fa2812afe2b6d858f22533f2965950d234d6"
+    },
+    {
+      "file": "xhs-06.png",
+      "platform": "xiaohongshu",
+      "order": 6,
+      "width": 1080,
+      "height": 1440,
+      "size": 8757,
+      "sha256": "397317df4f6194c6b07f0ed7e6a27d95424e813a75e57ef20a7838fef762b5c5"
+    }
+  ]
+}
